@@ -88,9 +88,9 @@ ball radius nor the averaging affected any safety factor.
 
 ## Mesh sensitivity of the reported maximum
 
-Reference design (`results/phase2/mesh_sensitivity_reference.csv`): 40.1 MPa on the production mesh,
-40.9 MPa on the finest. At the run-out the raw maximum rises unevenly from 14.3 to 21.8 MPa (22.7 MPa
-on the second finest mesh) while the ball average stays between 8.5 and 8.8 MPa.
+Reference design (`results/phase2/mesh_sensitivity_reference.csv`): 30.1 MPa on the production mesh,
+30.7 MPa on the finest. At the run-out the raw maximum rises unevenly from 10.7 to 16.4 MPa (17.0 MPa
+on the second finest mesh) while the ball average stays between 6.4 and 6.6 MPa.
 
 ![Mesh sensitivity](../results/phase2/mesh_sensitivity.png)
 
@@ -103,12 +103,12 @@ Twenty random designs, production against a finer mesh (`mesh_sensitivity.json`,
 | Load point displacement | -0.08 % | -0.25 % |
 
 **The production mesh underestimates the maximum stress in every one of the 20 designs**, which is
-not conservative. The finer mesh is itself slightly low (40.8 against 40.9 MPa on the reference).
+not conservative. The finer mesh is itself slightly low (30.6 against 30.7 MPa on the reference).
 The 1.1 margin on the required safety factor covers the worst case seen, but part of that margin is
 then spent on mesh error. Final candidates must be re-run on the finer mesh in Phase 3.
 
 Maximum interlayer tension (stress across the printed layers) is not converged on the reference
-design: 1.05 to 1.39 MPa over the five meshes. Treat it as an indication only.
+design: 0.79 to 1.04 MPa over the five meshes. Treat it as an indication only.
 
 ## Errors that verification caught
 
@@ -135,13 +135,13 @@ code that calls `garage.fea.analyse` directly bypasses it.
 
 ## Cost
 
-`results/phase2/timing.json`, 15 random designs, CAD included, on this laptop's CPU: median 3.9 s,
-maximum 5.6 s per evaluation. Times vary from run to run.
+`results/phase2/timing.json`, 15 random designs, CAD included, on this laptop's CPU: median 3.6 s,
+maximum 5.0 s per evaluation. Times vary from run to run.
 
 ## Limits
 
 - Nothing here validates the model against a printed part.
-- Reported displacements are linear. The reference moves 8.9 % of the arm length at the design load
-  and random designs up to 33 %. Every random design above 13 % also exceeds yield, so it only means "fails".
+- Reported displacements are linear. The reference moves 6.7 % of the arm length at the design load
+  and random designs up to 25 %. Every random design above 10 % also exceeds yield, so it only means "fails".
 - Isotropic, fully solid, no creep, no layer bonding, no residual stress, no contact at the clamp.
 - Thin-walled or very different part families would need their own sensitivity study.

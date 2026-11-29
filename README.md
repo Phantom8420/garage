@@ -3,7 +3,7 @@
 
 **Status: Phase 2 of 5 (geometry and verified FEA). Nothing has been optimised or measured yet.**
 
-Safety: parts from this repository are for low-load bench tests only (2.0 kg hanging mass at most,
+Safety: parts from this repository are for low-load bench tests only (1.5 kg hanging mass at most,
 eye protection on). Never use one in a human-carrying, flight-critical, load-critical or
 safety-critical application.
 
@@ -47,4 +47,4 @@ See `RESULTS.md`.
 - The rib run-out still meets the plate at a sharp re-entrant line (45 degrees); bending moment there is small,
   and its stress is averaged over 1 mm balls.
 - Stress near the clamp edge is left out of the maximum; the production mesh reads about 2 % low.
-- Small-displacement theory, although the reference design moves 8.9 % of its length at 2 kg.
+- Small-displacement theory, although the reference design moves 6.7 % of its length at 1.5 kg.

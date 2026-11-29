@@ -17,10 +17,10 @@ a simulation that has not been compared with a printed part.
 | Toolchain versions and smoke solve | see file; not a verification of the FEA | `experiments/check_toolchain.py` | `results/phase1/toolchain.json` |
 | Verification cases passed | 18 of 18 | `experiments/phase2_verification.py` | `results/phase2/verification.json` |
 | Convergence figure | `convergence.png` | same | `results/phase2/` |
-| Reference design maximum von Mises, production and finest mesh | 40.1 and 40.9 MPa | `experiments/phase2_mesh_sensitivity.py` | `results/phase2/mesh_sensitivity_reference.csv`, `mesh_sensitivity.png` |
+| Reference design maximum von Mises, production and finest mesh | 30.1 and 30.7 MPa | `experiments/phase2_mesh_sensitivity.py` | `results/phase2/mesh_sensitivity_reference.csv`, `mesh_sensitivity.png` |
 | Production against finer mesh, 20 random designs, maximum von Mises | mean -2.1 %, worst -4.1 % | same | `results/phase2/mesh_sensitivity.json`, designs in `mesh_sensitivity_random.csv` |
 | Same, load point displacement | mean -0.08 %, worst -0.25 % | same | same |
-| Time per evaluation, CAD included | median 3.9 s, maximum 5.6 s; varies per run | `experiments/phase2_timing.py` | `results/phase2/timing.json` |
-| Safety factor at 2 kg of eight hand-picked designs | 1.27 to 3.22 (3.3 required) | `experiments/phase2_feasibility.py` | `results/phase2/feasibility.csv` |
+| Time per evaluation, CAD included | median 3.6 s, maximum 5.0 s; varies per run | `experiments/phase2_timing.py` | `results/phase2/timing.json` |
+| Safety factor at 1.5 kg of eight hand-picked designs | 1.69 to 4.29 (3.3 required) | `experiments/phase2_feasibility.py` | `results/phase2/feasibility.csv` |
 
 CSV files start with `#` lines; read them with `comment="#"`.

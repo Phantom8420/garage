@@ -1,6 +1,6 @@
 {
   "_header": "DRAFT - engineering analysis, not validated for safety-critical use.",
-  "fingerprint": "a2ab3b8274d73a8f108cad5b9692ba01f1bc8738642e2377819bc6ccd2639bbe",
+  "fingerprint": "2c44defcf08ef0bc31571a75e91fe83f7b8523bb5a19e0ceaddf75734e43344b",
   "passed": true,
   "cases": [
     {
@@ -79,36 +79,36 @@
     },
     {
       "name": "lame_bore_displacement",
-      "computed": 0.008413011233058609,
+      "computed": 0.008413011233058753,
       "expected": 0.00841304347826087,
-      "error": 3.83276305953938e-06,
+      "error": 3.832763042425235e-06,
       "tolerance": 0.001,
       "passed": true
     },
     {
       "name": "lame_bore_von_mises_max",
-      "computed": 2.3135036912575844,
+      "computed": 2.313503691257566,
       "expected": 2.3115651263447745,
-      "error": 0.0008386373763456398,
+      "error": 0.0008386373763377631,
       "tolerance": 0.02,
       "passed": true
     },
     {
       "name": "lame_stress_l2_error",
-      "computed": 0.0017491098665864192,
+      "computed": 0.0017491098665865469,
       "expected": 0.0,
-      "error": 0.0017491098665864192,
+      "error": 0.0017491098665865469,
       "tolerance": 0.01,
       "passed": true
     },
     {
       "name": "lame_stress_convergence_rate",
-      "computed": 1.7915252717477816,
+      "computed": 1.7915252717476846,
       "expected": 2.0,
-      "error": 0.20847472825221836,
+      "error": 0.2084747282523154,
       "tolerance": 0.3,
       "passed": true,
-      "rate_over_all_sizes": 1.4219237453039508
+      "rate_over_all_sizes": 1.4219237453039273
     },
     {
       "name": "scikit_fem_displacement",
@@ -120,17 +120,17 @@
     },
     {
       "name": "half_vs_full_displacement",
-      "computed": 8.227060057429304,
-      "expected": 8.22538848633437,
-      "error": 0.00020322092965095102,
+      "computed": 6.170305529302119,
+      "expected": 6.1690518493917015,
+      "error": 0.0002032208418772707,
       "tolerance": 0.005,
       "passed": true
     },
     {
       "name": "half_vs_full_max_stress",
-      "computed": 40.14418022411845,
-      "expected": 40.307815770325384,
-      "error": 0.004059648062780958,
+      "computed": 30.108186335136153,
+      "expected": 30.230913207170733,
+      "error": 0.004059648188380532,
       "tolerance": 0.03,
       "passed": true
     },
@@ -144,9 +144,9 @@
     },
     {
       "name": "bracket_reaction_balance",
-      "computed": 4.7587944170042966e-11,
+      "computed": 9.241756237979305e-11,
       "expected": 0.0,
-      "error": 4.7587944170042966e-11,
+      "error": 9.241756237979305e-11,
       "tolerance": 1e-06,
       "passed": true
     }
@@ -209,32 +209,32 @@
       "h_mm": 2.5,
       "dofs": 3363,
       "bore_area_error": -1.5260536931904767e-06,
-      "stress_l2_error": 0.015758907269026585,
-      "bore_displacement": 0.008411278842697654,
+      "stress_l2_error": 0.01575890726902646,
+      "bore_displacement": 0.008411278842697665,
       "bore_displacement_exact": 0.00841304347826087,
-      "bore_von_mises_max": 2.324979492782836,
-      "bore_von_mises_mean": 2.292601899285891,
+      "bore_von_mises_max": 2.3249794927828518,
+      "bore_von_mises_mean": 2.2926018992858945,
       "bore_von_mises_exact": 2.3115651263447745
     },
     {
       "h_mm": 1.8,
       "dofs": 7206,
       "bore_area_error": -5.11333112074297e-07,
-      "stress_l2_error": 0.010357135676267322,
-      "bore_displacement": 0.008412350145126375,
+      "stress_l2_error": 0.010357135676267292,
+      "bore_displacement": 0.00841235014512637,
       "bore_displacement_exact": 0.00841304347826087,
-      "bore_von_mises_max": 2.3237336452472803,
-      "bore_von_mises_mean": 2.299579444831284,
+      "bore_von_mises_max": 2.3237336452472657,
+      "bore_von_mises_mean": 2.299579444831282,
       "bore_von_mises_exact": 2.3115651263447745
     },
     {
       "h_mm": 1.25,
       "dofs": 16926,
       "bore_area_error": -1.3521821218276386e-07,
-      "stress_l2_error": 0.005644124876387912,
+      "stress_l2_error": 0.0056441248763879626,
       "bore_displacement": 0.008412766193039099,
       "bore_displacement_exact": 0.00841304347826087,
-      "bore_von_mises_max": 2.3180612842243034,
+      "bore_von_mises_max": 2.318061284224298,
       "bore_von_mises_mean": 2.3038824695166333,
       "bore_von_mises_exact": 2.3115651263447745
     },
@@ -242,26 +242,26 @@
       "h_mm": 0.9,
       "dofs": 40923,
       "bore_area_error": -3.742290866082243e-08,
-      "stress_l2_error": 0.0031157959426940424,
-      "bore_displacement": 0.008412955048783935,
+      "stress_l2_error": 0.003115795942694008,
+      "bore_displacement": 0.00841295504878392,
       "bore_displacement_exact": 0.00841304347826087,
-      "bore_von_mises_max": 2.315695477791269,
-      "bore_von_mises_mean": 2.307114065990975,
+      "bore_von_mises_max": 2.315695477791263,
+      "bore_von_mises_mean": 2.3071140659909717,
       "bore_von_mises_exact": 2.3115651263447745
     },
     {
       "h_mm": 0.65,
       "dofs": 95373,
       "bore_area_error": -1.0214582846224118e-08,
-      "stress_l2_error": 0.0017491098665864192,
-      "bore_displacement": 0.008413011233058609,
+      "stress_l2_error": 0.0017491098665865469,
+      "bore_displacement": 0.008413011233058753,
       "bore_displacement_exact": 0.00841304347826087,
-      "bore_von_mises_max": 2.3135036912575844,
-      "bore_von_mises_mean": 2.3089569300291712,
+      "bore_von_mises_max": 2.313503691257566,
+      "bore_von_mises_mean": 2.3089569300292028,
       "bore_von_mises_exact": 2.3115651263447745
     }
   ],
-  "seconds": 40.477255499999956,
+  "seconds": 31.337588100001085,
   "python": "3.14.6",
   "versions": {
     "numpy": "2.5.5",

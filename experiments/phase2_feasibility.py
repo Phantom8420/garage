@@ -38,8 +38,6 @@ def main():
             continue
         row = {"design": name, "mass_g": r["mass_g"], "load_N": load, "max_von_mises_MPa": r["max_von_mises_MPa"],
                "safety_factor": r["safety_factor"],
-               # Linear elasticity: safety factor is inversely proportional to load.
-               "safety_factor_at_1.5kg": r["safety_factor"] * load / (1.5 * 9.80665),
                "displacement_over_arm_length": r["displacement_over_arm_length"]}
         rows.append(row)
         print(row, flush=True)
