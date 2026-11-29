@@ -1,0 +1,274 @@
+{
+  "_header": "DRAFT - engineering analysis, not validated for safety-critical use.",
+  "fingerprint": "a2ab3b8274d73a8f108cad5b9692ba01f1bc8738642e2377819bc6ccd2639bbe",
+  "passed": true,
+  "cases": [
+    {
+      "name": "patch_test_displacement",
+      "computed": 1.119176436114069e-15,
+      "expected": 0.0,
+      "error": 1.119176436114069e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "patch_test_stress",
+      "computed": 1.077168875259697e-14,
+      "expected": 0.0,
+      "error": 1.077168875259697e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "rigid_body_force",
+      "computed": 3.8241875204276225e-16,
+      "expected": 0.0,
+      "error": 3.8241875204276225e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "cantilever_deflection",
+      "computed": 6.890789689223329,
+      "expected": 6.956521739130435,
+      "error": 0.009448982174146442,
+      "tolerance": 0.01,
+      "passed": true,
+      "h_mm": 2.5,
+      "dofs": 11919
+    },
+    {
+      "name": "cantilever_zero_poisson_vs_timoshenko",
+      "computed": 6.966939495701585,
+      "expected": 6.96695652173913,
+      "error": 2.4438271563828572e-06,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "cantilever_bending_stress_mean_ratio",
+      "computed": 1.0000176382076922,
+      "expected": 1.0,
+      "error": 1.7638207692183272e-05,
+      "tolerance": 0.01,
+      "passed": true
+    },
+    {
+      "name": "cantilever_bending_stress_worst_ratio",
+      "computed": 1.0146829834816307,
+      "expected": 1.0,
+      "error": 0.014682983481630663,
+      "tolerance": 0.03,
+      "passed": true
+    },
+    {
+      "name": "cantilever_reaction_balance",
+      "computed": 1.2992556733719996e-10,
+      "expected": 0.0,
+      "error": 1.2992556733719996e-10,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "lame_bore_area",
+      "computed": 0.9999999897854172,
+      "expected": 1.0,
+      "error": 1.0214582846224118e-08,
+      "tolerance": 0.0001,
+      "passed": true
+    },
+    {
+      "name": "lame_bore_displacement",
+      "computed": 0.008413011233058609,
+      "expected": 0.00841304347826087,
+      "error": 3.83276305953938e-06,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "lame_bore_von_mises_max",
+      "computed": 2.3135036912575844,
+      "expected": 2.3115651263447745,
+      "error": 0.0008386373763456398,
+      "tolerance": 0.02,
+      "passed": true
+    },
+    {
+      "name": "lame_stress_l2_error",
+      "computed": 0.0017491098665864192,
+      "expected": 0.0,
+      "error": 0.0017491098665864192,
+      "tolerance": 0.01,
+      "passed": true
+    },
+    {
+      "name": "lame_stress_convergence_rate",
+      "computed": 1.7915252717477816,
+      "expected": 2.0,
+      "error": 0.20847472825221836,
+      "tolerance": 0.3,
+      "passed": true,
+      "rate_over_all_sizes": 1.4219237453039508
+    },
+    {
+      "name": "scikit_fem_displacement",
+      "computed": 1.2367771469557737e-12,
+      "expected": 0.0,
+      "error": 1.2367771469557737e-12,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "half_vs_full_displacement",
+      "computed": 8.227060057429304,
+      "expected": 8.22538848633437,
+      "error": 0.00020322092965095102,
+      "tolerance": 0.005,
+      "passed": true
+    },
+    {
+      "name": "half_vs_full_max_stress",
+      "computed": 40.14418022411845,
+      "expected": 40.307815770325384,
+      "error": 0.004059648062780958,
+      "tolerance": 0.03,
+      "passed": true
+    },
+    {
+      "name": "bracket_mesh_volume",
+      "computed": 1.000003653102388,
+      "expected": 1.0,
+      "error": 3.6531023879238234e-06,
+      "tolerance": 0.0001,
+      "passed": true
+    },
+    {
+      "name": "bracket_reaction_balance",
+      "computed": 4.7587944170042966e-11,
+      "expected": 0.0,
+      "error": 4.7587944170042966e-11,
+      "tolerance": 1e-06,
+      "passed": true
+    }
+  ],
+  "cantilever_convergence": [
+    {
+      "h_mm": 10.0,
+      "dofs": 1323,
+      "deflection_mm": 6.833572135647066,
+      "euler_bernoulli_mm": 6.956521739130435,
+      "stress_ratio_mean": 1.0001057607604222,
+      "stress_ratio_worst": 0.9819747768909902,
+      "max_stress_midspan_MPa": 8.780620504260883,
+      "reaction_error": 2.1111085771513252e-10
+    },
+    {
+      "h_mm": 5.0,
+      "dofs": 2865,
+      "deflection_mm": 6.871020284838661,
+      "euler_bernoulli_mm": 6.956521739130435,
+      "stress_ratio_mean": 0.9998906635197936,
+      "stress_ratio_worst": 0.9765227677451295,
+      "max_stress_midspan_MPa": 8.944242638904457,
+      "reaction_error": 1.0901326707911467e-10
+    },
+    {
+      "h_mm": 2.5,
+      "dofs": 11919,
+      "deflection_mm": 6.890789689223329,
+      "euler_bernoulli_mm": 6.956521739130435,
+      "stress_ratio_mean": 1.0000176382076922,
+      "stress_ratio_worst": 1.0146829834816307,
+      "max_stress_midspan_MPa": 8.991684982812385,
+      "reaction_error": 1.2992556733719996e-10
+    },
+    {
+      "h_mm": 1.25,
+      "dofs": 66954,
+      "deflection_mm": 6.901920087372529,
+      "euler_bernoulli_mm": 6.956521739130435,
+      "stress_ratio_mean": 1.0000052875974264,
+      "stress_ratio_worst": 1.0043306904273945,
+      "max_stress_midspan_MPa": 8.985270107546967,
+      "reaction_error": 6.12385534032314e-11
+    }
+  ],
+  "lame_convergence": [
+    {
+      "h_mm": 5.0,
+      "dofs": 984,
+      "bore_area_error": -1.1132297561777804e-05,
+      "stress_l2_error": 0.03065550638617766,
+      "bore_displacement": 0.008405516785284296,
+      "bore_displacement_exact": 0.00841304347826087,
+      "bore_von_mises_max": 2.318869858134081,
+      "bore_von_mises_mean": 2.2807904249663737,
+      "bore_von_mises_exact": 2.3115651263447745
+    },
+    {
+      "h_mm": 2.5,
+      "dofs": 3363,
+      "bore_area_error": -1.5260536931904767e-06,
+      "stress_l2_error": 0.015758907269026585,
+      "bore_displacement": 0.008411278842697654,
+      "bore_displacement_exact": 0.00841304347826087,
+      "bore_von_mises_max": 2.324979492782836,
+      "bore_von_mises_mean": 2.292601899285891,
+      "bore_von_mises_exact": 2.3115651263447745
+    },
+    {
+      "h_mm": 1.8,
+      "dofs": 7206,
+      "bore_area_error": -5.11333112074297e-07,
+      "stress_l2_error": 0.010357135676267322,
+      "bore_displacement": 0.008412350145126375,
+      "bore_displacement_exact": 0.00841304347826087,
+      "bore_von_mises_max": 2.3237336452472803,
+      "bore_von_mises_mean": 2.299579444831284,
+      "bore_von_mises_exact": 2.3115651263447745
+    },
+    {
+      "h_mm": 1.25,
+      "dofs": 16926,
+      "bore_area_error": -1.3521821218276386e-07,
+      "stress_l2_error": 0.005644124876387912,
+      "bore_displacement": 0.008412766193039099,
+      "bore_displacement_exact": 0.00841304347826087,
+      "bore_von_mises_max": 2.3180612842243034,
+      "bore_von_mises_mean": 2.3038824695166333,
+      "bore_von_mises_exact": 2.3115651263447745
+    },
+    {
+      "h_mm": 0.9,
+      "dofs": 40923,
+      "bore_area_error": -3.742290866082243e-08,
+      "stress_l2_error": 0.0031157959426940424,
+      "bore_displacement": 0.008412955048783935,
+      "bore_displacement_exact": 0.00841304347826087,
+      "bore_von_mises_max": 2.315695477791269,
+      "bore_von_mises_mean": 2.307114065990975,
+      "bore_von_mises_exact": 2.3115651263447745
+    },
+    {
+      "h_mm": 0.65,
+      "dofs": 95373,
+      "bore_area_error": -1.0214582846224118e-08,
+      "stress_l2_error": 0.0017491098665864192,
+      "bore_displacement": 0.008413011233058609,
+      "bore_displacement_exact": 0.00841304347826087,
+      "bore_von_mises_max": 2.3135036912575844,
+      "bore_von_mises_mean": 2.3089569300291712,
+      "bore_von_mises_exact": 2.3115651263447745
+    }
+  ],
+  "seconds": 40.477255499999956,
+  "python": "3.14.6",
+  "versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "gmsh": "4.15.2",
+    "cadquery-ocp": "7.9.3.1.1",
+    "pypardiso": "0.4.7",
+    "mkl": "2026.2.2"
+  }
+}
