@@ -1,0 +1,125 @@
+# DRAFT - engineering analysis, not validated for safety-critical use.
+# Units: mm, N, MPa (= N/mm^2), g, g/cm^3, degrees C unless a field name says otherwise.
+name: bracket_arm
+description: >
+  Ribbed cantilever bracket arm. A rigid pad is clamped between two plates; a tapered
+  plate with longitudinal ribs carries a hanging mass at a hole near the tip.
+choice_rationale: >
+  A load-bearing cantilever bracket was chosen over a hook or drone arm because (1) its
+  bending response has a closed-form Euler-Bernoulli reference, (2) it deflects by a
+  millimetre-scale amount under a 2 kg mass, readable with a dial indicator, (3) its flat
+  face takes a strain gauge, (4) it prints flat without support, with bending stress
+  in the layer plane, and (5) unlike a drone arm it invites no flight-critical reuse.
+
+coordinate_system: >
+  z = 0 is the print-bed face. x = 0 is the pad/arm interface, +x points to the tip, the pad
+  occupies x < 0. Ribs stand on the +z side. For the test the part is inverted, so the flat
+  z = 0 face is uppermost and gravity acts along +z of the part frame.
+
+fixed_geometry:
+  pad_length: 30.0
+  pad_width: 44.0
+  pad_thickness: 12.0
+  pad_bolt_diameter: 5.5
+  pad_bolt_spacing: 26.0
+  arm_length: 110.0
+  load_x: 100.0
+  load_hole_diameter: 5.5
+  rib_end_x: 88.0
+  hole_row_x: [20.0, 78.0]
+
+fixed_surfaces:
+  - name: clamp_faces
+    description: Both large faces of the pad, idealised as fully fixed. Real clamps have compliance.
+    select: {planes_z: [0.0, 12.0], x_range: [-30.0, 0.0]}
+    constraint: {ux: 0.0, uy: 0.0, uz: 0.0}
+
+load_cases:
+  - name: tip_hang_design
+    magnitude_N: 19.6133
+    magnitude_basis: 2.000 kg x 9.80665 m/s^2
+    direction: [0.0, 0.0, 1.0]
+    application_surface:
+      name: washer_annulus
+      description: Washer contact ring on the z = 0 face, concentric with the load hole.
+      select: {plane_z: 0.0, center_xy: [100.0, 0.0], inner_diameter: 5.5, outer_diameter: 10.0}
+
+test_load:
+  maximum_N: 19.6133
+  maximum_mass_kg: 2.0
+  reasoning: >
+    2 kg can be applied by hand with small masses; falling 50 mm onto a padded tray it
+    releases about 1 J. Designs must keep stress below the datasheet yield strength by
+    minimum_safety_factor x safety_factor_margin, which leaves room for creep and print
+    defects. Never exceed this mass, whatever safety factor the simulation reports.
+
+material:
+  name: PLA (Prusament PLA used as the reference datasheet)
+  status: ASSUMPTION until the filament actually printed is identified and its datasheet checked
+  density_g_cm3: 1.24
+  youngs_modulus_MPa: 2300.0
+  youngs_modulus_pm_MPa: 100.0
+  yield_strength_MPa: 51.0
+  yield_strength_pm_MPa: 3.0
+  poisson_ratio: 0.35
+  poisson_ratio_status: ASSUMPTION, not in the datasheet, to be checked
+  source:
+    document: Technical datasheet, Prusament PLA by Prusa Polymers, version 1.1, 27-07-2022
+    url: https://www.matterhackers.com/r/xFvGl8
+    verified: values read from page 2 of the PDF; the url is a distributor copy
+    specimen_print: 0.20 mm layers, 2 perimeters, 100 percent rectilinear infill, no solid top/bottom layers, 215 C
+    basis: tensile (ISO 527-1), Horizontal print direction
+    note: The datasheet does not define its +/- values, so they are not treated as standard deviations.
+  anisotropy:
+    flag: >
+      Printed PLA is anisotropic. The solver uses one isotropic modulus and strength,
+      which is a modelling simplification.
+    tensile_modulus_vertical_xz_MPa: 2400.0
+    tensile_yield_vertical_xz_MPa: 59.0
+    flexural_modulus_horizontal_MPa: 3100.0
+    flexural_modulus_vertical_xz_MPa: 3200.0
+    interlayer_adhesion_MPa: 17.0
+    interlayer_adhesion_pm_MPa: 3.0
+    modulus_spread_note: >
+      The same sheet gives 2300 MPa in tension and 3100 MPa in flexure (35 percent apart). The part
+      works in bending, so a pre-calibration displacement error of that order is expected. The tensile
+      value is kept as the nominal because it is conservative for displacement.
+    literature:
+      citation: >
+        H. Gonabadi, A. Yadav, S. J. Bull, The effect of processing parameters on the mechanical
+        characteristics of PLA produced by a 3D FFF printer, Int. J. Adv. Manuf. Technol. 111,
+        695-709 (2020), doi:10.1007/s00170-020-06138-4
+      finding: On-edge 55 MPa and 3.5 GPa; abstract states about 91 and 40 percent less for upright.
+      verified: abstract and bibliographic data read from Crossref; full text NOT read
+  heat_deflection_C: 55.0
+
+targets:
+  mass_target_g: 30.0
+  mass_target_status: Design goal set by this project, not derived from an external requirement.
+  mass_target_basis: Whole part, solid material. The fixed pad alone is about 19 g, so about 11 g is left for the arm.
+  minimum_safety_factor: 3.0
+  safety_factor_margin: 1.1
+
+build_volume_mm: [180.0, 180.0, 180.0]
+build_volume_status: ASSUMPTION, conservative small-printer envelope, replace with the real printer
+
+print_constraints:
+  orientation: flat, z = 0 face on the bed, ribs up, no support
+  nozzle_mm: 0.4
+  layer_height_mm: 0.2
+  min_wall_mm: 1.2
+  max_overhang_deg: 45.0
+  min_gap_mm: 1.0
+
+# Bounded design vector, 10 entries.
+parameters:
+  plate_thickness: {min: 2.0, max: 4.0, unit: mm}
+  root_width: {min: 24.0, max: 36.0, unit: mm}
+  tip_width_ratio: {min: 0.6, max: 1.0, unit: "-"}
+  rib_count: {min: 1, max: 3, unit: "-", integer: true}
+  rib_height: {min: 2.0, max: 8.0, unit: mm}
+  rib_tip_ratio: {min: 0.2, max: 1.0, unit: "-"}
+  rib_thickness: {min: 1.6, max: 4.0, unit: mm}
+  fillet_radius: {min: 0.8, max: 2.0, unit: mm}
+  hole_diameter: {min: 3.0, max: 8.0, unit: mm}
+  hole_count: {min: 0, max: 5, unit: per bay, integer: true}

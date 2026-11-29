@@ -1,0 +1,32 @@
+# DRAFT - engineering analysis, not validated for safety-critical use.
+[project]
+name = "garage"
+version = "0.1.0"
+description = "Verified generate-simulate-score loop for parametric parts, with a calibrated digital twin"
+requires-python = ">=3.11"
+dependencies = [
+  "cadquery==2.8.0",
+  "cadquery-ocp==7.9.3.1.1",
+  "gmsh==4.15.2",
+  "scikit-fem==12.0.2",
+  "meshio==5.3.5",
+  "numpy==2.5.5",
+  "scipy==1.18.1",
+  "matplotlib==3.11.2",
+  "pyyaml==6.0.4",
+  "trimesh==5.2.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0", "hypothesis==6.170.24"]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["garage"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

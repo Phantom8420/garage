@@ -1,0 +1,45 @@
+{
+  "_header": "DRAFT - engineering analysis, not validated for safety-critical use.",
+  "seed": 20261129,
+  "samples": 1000,
+  "status_counts": {
+    "valid": 502,
+    "hole_ligament": 216,
+    "rib_tip_too_low": 181,
+    "ribs_above_pad": 97,
+    "rib_gap": 4
+  },
+  "valid_mass_g": {
+    "min": 25.830092446450536,
+    "median": 32.181620643073856,
+    "max": 40.564738472000826
+  },
+  "valid_at_or_below_mass_target": 115,
+  "cad_seconds_per_valid_part": {
+    "mean": 0.3833946970119277,
+    "p95": 0.5589287649997914,
+    "max": 0.8426372999992964
+  },
+  "reference": {
+    "params": {
+      "plate_thickness": 3.0,
+      "root_width": 30.0,
+      "tip_width_ratio": 0.7,
+      "rib_count": 2,
+      "rib_height": 6.0,
+      "rib_tip_ratio": 0.4,
+      "rib_thickness": 2.4,
+      "fillet_radius": 1.5,
+      "hole_diameter": 6.0,
+      "hole_count": 3
+    },
+    "mass_g": 31.262663698636803,
+    "volume_mm3": 25211.825563416776,
+    "bbox_mm": [
+      140.0,
+      44.0,
+      12.0
+    ],
+    "stl_triangles": 2592
+  }
+}

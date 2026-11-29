@@ -1,0 +1,5 @@
+# DRAFT - engineering analysis, not validated for safety-critical use.
+__pycache__/
+.pytest_cache/
+.hypothesis/
+*.egg-info/

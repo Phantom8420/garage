@@ -1,0 +1,18 @@
+<!-- DRAFT - engineering analysis, not validated for safety-critical use. -->
+# Results index
+
+No stress, displacement, optimisation or physical-measurement result exists yet (Phase 1 only).
+
+| Number or figure | Value | Script | Output file |
+|---|---|---|---|
+| Random vectors that give a valid part | 502 of 1000 (seed 20261129) | `experiments/phase1_geometry.py` | `results/phase1/summary.json`, every vector in `samples.csv` |
+| Rejections by reason | 216 hole_ligament, 181 rib_tip_too_low, 97 ribs_above_pad, 4 rib_gap | same | same |
+| Mass of valid parts | 25.8 to 40.6 g, median 32.2 g | same | same |
+| Valid parts at or under the 30 g target | 115 of 502 | same | same |
+| CAD kernel failures at bounds and rule equalities | 0 of 3000 (seed 5) | `experiments/phase1_boundary_stress.py` | `results/phase1/boundary_stress.json` |
+| CAD time per valid part, laptop | see `cad_seconds_per_valid_part`; varies per run | `experiments/phase1_geometry.py` | `results/phase1/summary.json` |
+| Reference design mass (hand-picked, not optimised) | 31.26 g | same | same |
+| Reference design figure and geometry | `reference.png`, `.step`, `.stl` | same | `results/phase1/` |
+| Toolchain versions and smoke solve | see file; not a verification of the FEA | `experiments/check_toolchain.py` | `results/phase1/toolchain.json` |
+
+CSV files start with `#` lines; read them with `comment="#"`.

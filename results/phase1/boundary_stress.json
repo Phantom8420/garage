@@ -1,0 +1,13 @@
+{
+  "_header": "DRAFT - engineering analysis, not validated for safety-critical use.",
+  "seed": 5,
+  "samples": 3000,
+  "status_counts": {
+    "valid": 1433,
+    "hole_ligament": 583,
+    "rib_tip_too_low": 465,
+    "ribs_above_pad": 454,
+    "rib_gap": 65
+  },
+  "kernel_failures": []
+}

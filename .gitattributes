@@ -1,0 +1,5 @@
+# DRAFT - engineering analysis, not validated for safety-critical use.
+*.stl binary
+*.png binary
+*.csv text eol=lf
+*.step text eol=lf
