@@ -2,7 +2,7 @@
 # Windows without make: run the recipe lines directly (see README).
 PY ?= python
 
-.PHONY: install test phase1
+.PHONY: install test phase1 phase2
 
 install:
 	$(PY) -m pip install -e .[dev]
@@ -14,3 +14,9 @@ phase1:
 	$(PY) experiments/check_toolchain.py
 	$(PY) experiments/phase1_geometry.py
 	$(PY) experiments/phase1_boundary_stress.py
+
+phase2:
+	$(PY) experiments/phase2_verification.py
+	$(PY) experiments/phase2_mesh_sensitivity.py
+	$(PY) experiments/phase2_feasibility.py
+	$(PY) experiments/phase2_timing.py
