@@ -182,7 +182,7 @@ def test_spec_is_internally_consistent():
     assert sel["center_xy"] == [g["load_x"], 0.0]
     assert sel["inner_diameter"] == g["load_hole_diameter"]
     fixed = SPEC["fixed_surfaces"][0]["select"]
-    assert fixed["planes_z"] == [0.0, g["pad_thickness"]] and fixed["x_range"] == [-g["pad_length"], 0.0]
+    assert fixed["planes_z"] == [0.0, g["pad_thickness"]] and fixed["x_range"] == [-g["pad_length"], -5.0]
     assert SPEC["test_load"]["maximum_N"] == pytest.approx(SPEC["test_load"]["maximum_mass_kg"] * 9.80665, abs=1e-4)
     assert "ASSUMPTION" in m["status"] and m["source"]["url"] and m["anisotropy"]["flag"]
 

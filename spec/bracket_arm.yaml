@@ -30,8 +30,10 @@ fixed_geometry:
 
 fixed_surfaces:
   - name: clamp_faces
-    description: Both large faces of the pad, idealised as fully fixed. Real clamps have compliance.
-    select: {planes_z: [0.0, 12.0], x_range: [-30.0, 0.0]}
+    description: >
+      Both large faces of the pad up to 5 mm short of the arm, idealised as fully fixed. The setback keeps
+      the clamp-edge singularity away from the peak-moment section. Real clamps have compliance.
+    select: {planes_z: [0.0, 12.0], x_range: [-30.0, -5.0]}
     constraint: {ux: 0.0, uy: 0.0, uz: 0.0}
 
 load_cases:
