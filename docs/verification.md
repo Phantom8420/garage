@@ -52,7 +52,7 @@ Run by `experiments/phase2_verification.py` into `results/phase2/verification.js
 | Half model displacement | full model | 0.02 % | 0.5 % |
 | Half model maximum stress | full model | 0.41 % | 3 % |
 | Bracket mesh volume | CAD volume | 3.7e-6 | 1e-4 |
-| Bracket reaction | applied load | 4.8e-11 | 1e-6 |
+| Bracket reaction | applied load | 9.2e-11 | 1e-6 |
 
 ![Convergence](../results/phase2/convergence.png)
 
