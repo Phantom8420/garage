@@ -1,0 +1,31 @@
+{
+  "_header": "DRAFT - engineering analysis, not validated for safety-critical use.",
+  "seed": 20261129,
+  "designs": 15,
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "total_seconds": {
+    "median": 3.878883199999109,
+    "min": 3.340989799999079,
+    "max": 5.6317838999984815
+  },
+  "cad_seconds": {
+    "median": 0.33897439999964263,
+    "min": 0.23567170000023907,
+    "max": 0.6192136000008759
+  },
+  "mesh_seconds": {
+    "median": 1.259029400000145,
+    "min": 0.8821232999998756,
+    "max": 2.140438299999005
+  },
+  "solve_seconds": {
+    "median": 1.7022467000006145,
+    "min": 1.3332544000004418,
+    "max": 2.410577300001023
+  },
+  "post_seconds": {
+    "median": 0.6081316999989212,
+    "min": 0.49484059999849705,
+    "max": 0.8177298999999039
+  }
+}

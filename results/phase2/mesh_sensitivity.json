@@ -1,0 +1,44 @@
+{
+  "_header": "DRAFT - engineering analysis, not validated for safety-critical use.",
+  "seed": 20261129,
+  "designs": 20,
+  "failures": [],
+  "production_mesh": [
+    4.0,
+    1.0
+  ],
+  "fine_mesh": [
+    2.5,
+    0.5
+  ],
+  "production_vs_fine_relative_error": {
+    "max_von_mises_MPa": {
+      "mean": -0.020506864586995764,
+      "worst": -0.04146389742448153,
+      "max_abs": 0.04146389742448153
+    },
+    "max_regular_MPa": {
+      "mean": -0.020506864586995764,
+      "worst": -0.04146389742448153,
+      "max_abs": 0.04146389742448153
+    },
+    "max_sharp_zone_averaged_MPa": {
+      "mean": 0.007274934924657961,
+      "worst": 0.02448052639682685,
+      "max_abs": 0.02448052639682685
+    },
+    "load_point_displacement_mm": {
+      "mean": -0.0008318522725587252,
+      "worst": -0.002544114096601713,
+      "max_abs": 0.002544114096601713
+    }
+  },
+  "max_abs_volume_error": 4.752735601076807e-06,
+  "governed_by_sharp_zone": 0,
+  "max_displacement_over_arm_length": 0.3287268937420245,
+  "production_fea_seconds_excluding_cad": {
+    "median": 4.364,
+    "max": 6.488
+  },
+  "median_dofs": 54241.5
+}
