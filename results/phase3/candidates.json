@@ -1,0 +1,134 @@
+{
+  "_header": "DRAFT - engineering analysis, not validated for safety-critical use.",
+  "verification_fingerprint": "2c44defcf08ef0bc31571a75e91fe83f7b8523bb5a19e0ceaddf75734e43344b",
+  "fine_mesh": [
+    2.5,
+    0.5
+  ],
+  "required_safety_factor": 3.3000000000000003,
+  "candidates": {
+    "best_random": {
+      "source": {
+        "method": "random",
+        "seed": "20261208",
+        "evaluation": "92",
+        "score": "39.9810189921852"
+      },
+      "params": {
+        "plate_thickness": 2.85616828982774,
+        "root_width": 35.155038494268624,
+        "tip_width_ratio": 0.9753030589364128,
+        "rib_count": 3,
+        "rib_height": 7.12466666582594,
+        "rib_tip_ratio": 0.8962274421796872,
+        "rib_thickness": 3.6975362520232675,
+        "fillet_radius": 1.2002203765603978,
+        "hole_diameter": 5.050985587112832,
+        "hole_count": 3
+      },
+      "production": {
+        "mass_g": 39.9810189921852,
+        "max_von_mises_MPa": 15.227147575618936,
+        "safety_factor": 3.349281258799845,
+        "governed_by": "regular",
+        "load_point_displacement_mm": 1.836666519734352,
+        "displacement_over_arm_length": 0.02010082503030447,
+        "max_interlayer_tension_MPa": 0.9926021916596093,
+        "dofs": 93669
+      },
+      "fine": {
+        "mass_g": 39.9810189921852,
+        "max_von_mises_MPa": 15.335678577553393,
+        "safety_factor": 3.325578306958516,
+        "governed_by": "regular",
+        "load_point_displacement_mm": 1.8404452496551387,
+        "displacement_over_arm_length": 0.020142909324338376,
+        "max_interlayer_tension_MPa": 1.0204881401261723,
+        "dofs": 309522
+      },
+      "meets_required_safety_factor_on_fine_mesh": true
+    },
+    "best_cma_es": {
+      "source": {
+        "method": "cma_es",
+        "seed": "20261212",
+        "evaluation": "87",
+        "score": "33.321725615774994"
+      },
+      "params": {
+        "plate_thickness": 2.2710177185722737,
+        "root_width": 33.801860180155124,
+        "tip_width_ratio": 0.6103932533797793,
+        "rib_count": 3,
+        "rib_height": 7.937157977957236,
+        "rib_tip_ratio": 0.35011049091730223,
+        "rib_thickness": 3.401203480315087,
+        "fillet_radius": 1.3054738540430957,
+        "hole_diameter": 4.092993750405395,
+        "hole_count": 0
+      },
+      "production": {
+        "mass_g": 33.321725615774994,
+        "max_von_mises_MPa": 14.139065860017821,
+        "safety_factor": 3.6070275437514456,
+        "governed_by": "regular",
+        "load_point_displacement_mm": 3.1676693325705045,
+        "displacement_over_arm_length": 0.03631961974327128,
+        "max_interlayer_tension_MPa": 1.5248065833896198,
+        "dofs": 77445
+      },
+      "fine": {
+        "mass_g": 33.321725615774994,
+        "max_von_mises_MPa": 14.755046442297692,
+        "safety_factor": 3.4564445594559685,
+        "governed_by": "regular",
+        "load_point_displacement_mm": 3.171039483437956,
+        "displacement_over_arm_length": 0.0363642041017213,
+        "max_interlayer_tension_MPa": 1.4753491264667498,
+        "dofs": 252132
+      },
+      "meets_required_safety_factor_on_fine_mesh": true
+    },
+    "best_bayes_opt": {
+      "source": {
+        "method": "bayes_opt",
+        "seed": "20261205",
+        "evaluation": "77",
+        "score": "31.898945510415338"
+      },
+      "params": {
+        "plate_thickness": 2.0438450613375845,
+        "root_width": 28.24199230533753,
+        "tip_width_ratio": 0.7873035854452332,
+        "rib_count": 3,
+        "rib_height": 7.675250885975454,
+        "rib_tip_ratio": 0.27943504551333764,
+        "rib_thickness": 3.6079800988246506,
+        "fillet_radius": 1.6266111912011816,
+        "hole_diameter": 6.6958941148859905,
+        "hole_count": 0
+      },
+      "production": {
+        "mass_g": 31.898945510415338,
+        "max_von_mises_MPa": 14.541144743529719,
+        "safety_factor": 3.5072892058717144,
+        "governed_by": "regular",
+        "load_point_displacement_mm": 4.10302576659234,
+        "displacement_over_arm_length": 0.0473153333183068,
+        "max_interlayer_tension_MPa": 1.697360226973804,
+        "dofs": 64581
+      },
+      "fine": {
+        "mass_g": 31.898945510415338,
+        "max_von_mises_MPa": 14.864380000456299,
+        "safety_factor": 3.4310210044707166,
+        "governed_by": "regular",
+        "load_point_displacement_mm": 4.109035244073753,
+        "displacement_over_arm_length": 0.04738051220864279,
+        "max_interlayer_tension_MPa": 1.4592011949346033,
+        "dofs": 197025
+      },
+      "meets_required_safety_factor_on_fine_mesh": true
+    }
+  }
+}

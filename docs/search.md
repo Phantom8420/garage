@@ -50,3 +50,18 @@ for every method.
 Runs were spread over 4 processes with 4 MKL threads each. Under that load a valid evaluation took a
 median of 7.2 s (maximum 30 s), against 3.6 s for one process alone (`results/phase2/timing.json`).
 A rejected design costs well under 0.1 s. The whole search took about an hour of wall time.
+
+## Candidates on the finer mesh
+
+`experiments/phase3_candidates.py` re-runs each method's lightest feasible design on the finer mesh
+(2.5 mm, scale 0.5) and writes STEP, STL, a render and a one-page summary to `results/phase3/candidates/`
+(numbers in `results/phase3/candidates.json`).
+
+| Candidate | Mass | Safety factor, production | Safety factor, finer mesh |
+|---|---|---|---|
+| best_bayes_opt | 31.9 g | 3.51 | 3.43 |
+| best_cma_es | 33.3 g | 3.61 | 3.46 |
+| best_random | 40.0 g | 3.35 | 3.33 |
+
+All three still meet 3.3 on the finer mesh, the random-search design by under 1 %. The production mesh
+read the stress 0.7 to 4.4 % low, in line with Phase 2. None of this has been checked against a printed part.
