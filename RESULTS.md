@@ -1,7 +1,7 @@
 <!-- DRAFT - engineering analysis, not validated for safety-critical use. -->
 # Results index
 
-No optimisation or physical-measurement result exists yet (Phases 1 and 2 only). Every stress below is
+No physical-measurement result exists yet (Phases 1 to 3). Every stress below is
 a simulation that has not been compared with a printed part.
 
 | Number or figure | Value | Script | Output file |
@@ -22,5 +22,10 @@ a simulation that has not been compared with a printed part.
 | Same, load point displacement | mean -0.08 %, worst -0.25 % | same | same |
 | Time per evaluation, CAD included | median 3.6 s, maximum 5.0 s; varies per run | `experiments/phase2_timing.py` | `results/phase2/timing.json` |
 | Safety factor at 1.5 kg of eight hand-picked designs | 1.69 to 4.29 (3.3 required) | `experiments/phase2_feasibility.py` | `results/phase2/feasibility.csv` |
+| Design search, final best score, median of 10 seeds (95 % bootstrap) | random 42.0 g (40.0 to 45.9), CMA-ES 38.0 g (37.0 to 40.8), Bayesian optimisation 33.2 g (32.5 to 40.2) | `experiments/phase3_search.py` | `results/phase3/search_summary.json`, every evaluation in `search_log.csv` |
+| Seeds that found a design meeting SF 3.3 | random 2, CMA-ES 6, Bayesian optimisation 7 (of 10); none at or under 30 g | same | same |
+| Lightest feasible searched design, production mesh | 31.9 g | same | same |
+| Search convergence figure | `search_convergence.png` | same | `results/phase3/` |
+| Time per valid evaluation, 4 parallel processes | median 7.2 s, maximum 30 s | same | `results/phase3/search_summary.json` |
 
 CSV files start with `#` lines; read them with `comment="#"`.
