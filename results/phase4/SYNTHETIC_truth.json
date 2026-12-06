@@ -1,0 +1,23 @@
+{
+  "_header": "DRAFT - engineering analysis, not validated for safety-critical use.",
+  "_note": "SYNTHETIC: invented values used to generate the synthetic session.",
+  "seed": 20261208,
+  "model_response": "results/phase4/model_response.json",
+  "E_MPa": 2700.0,
+  "c_rig_mm_per_N": 0.02,
+  "counts_per_strain": -1073741824.0,
+  "counts_noise_sd": 300.0,
+  "strain_drift_sd_per_step": 1e-06,
+  "dial_noise_sd_mm": 0.003,
+  "dial_resolution_mm": 0.01,
+  "dial_zero_shift_sd_mm": 0.01,
+  "creep_on_unloading": 0.01,
+  "mass_piece_error_g": [
+    -4.0,
+    0.0
+  ],
+  "gauge_ohm": 350.0,
+  "gauge_factor": 2.0,
+  "shunt_ohm": 175000.0,
+  "dial_sign": -1
+}

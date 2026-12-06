@@ -1,7 +1,7 @@
 <!-- DRAFT - engineering analysis, not validated for safety-critical use. -->
 # Results index
 
-No physical-measurement result exists yet (Phases 1 to 3). Every stress below is
+No physical-measurement result exists yet (Phases 1 to 4). Phase 4 rows marked SYNTHETIC come from invented data. Every stress below is
 a simulation that has not been compared with a printed part.
 
 | Number or figure | Value | Script | Output file |
@@ -30,5 +30,10 @@ a simulation that has not been compared with a printed part.
 | Sobol total-order indices of safety factor, +/- 10 % box around the best design | rib height 0.53 (0.32 to 0.78), rib thickness 0.15 (0.09 to 0.21), others 0.06 or less | `experiments/phase3_sensitivity.py` | `results/phase3/sensitivity.json`, `sobol.png`, every design in `sobol.csv` |
 | One-at-a-time sweeps around the best design | 17 of 65 rejected; centre is bounded by geometry rules | same | `results/phase3/oat.csv`, `oat.png` |
 | Best design per method re-run on the finer mesh | 31.9 g SF 3.43 (Bayesian optimisation), 33.3 g SF 3.46 (CMA-ES), 40.0 g SF 3.33 (random) | `experiments/phase3_candidates.py` | `results/phase3/candidates.json`; STEP, STL, render and one-page summary each in `results/phase3/candidates/` |
+| Predicted gauge strain and dial reading per newton, best_bayes_opt | 142.13 microstrain/N, 0.2094 mm/N (finer mesh) | `experiments/phase4_model_response.py` | `results/phase4/model_response.json` |
+| SYNTHETIC: fitted modulus against the invented 2700 MPa | 2694 +/- 4 MPa | `experiments/phase4_synthetic.py`, `experiments/phase4_calibrate.py` | `results/phase4/calibration_synthetic.json` |
+| SYNTHETIC: fitted rig compliance against the invented 0.020 mm/N | 0.0202 +/- 0.0004 mm/N | same | same |
+| SYNTHETIC: held-out cycle, prior and calibrated RMS error | strain 169 and 6 microstrain; dial 0.082 and 0.010 mm | same | same, figure `calibration_synthetic.png` |
+| Measured modulus, rig compliance, hysteresis | PENDING: no test run | `experiments/phase4_logger.py`, `experiments/phase4_calibrate.py` | `results/phase4/measured/` (none yet) |
 
 CSV files start with `#` lines; read them with `comment="#"`.

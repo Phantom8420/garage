@@ -1,0 +1,65 @@
+{
+  "_header": "DRAFT - engineering analysis, not validated for safety-critical use.",
+  "data_kind": "SYNTHETIC",
+  "session": "results/phase4/SYNTHETIC_measurements",
+  "model_response": "results/phase4/model_response.json",
+  "mesh": "fine",
+  "E0_MPa": 2300.0,
+  "k_e_strain_per_N": 0.00014213238306386383,
+  "k_d_mm_per_N": 0.20942007837068974,
+  "fit_all_cycles": {
+    "E_MPa": 2693.635354373543,
+    "E_se_MPa": 4.364584628456133,
+    "c_rig_mm_per_N": 0.02016186192451283,
+    "c_rig_se_mm_per_N": 0.00041018879448231216,
+    "strain_slope_per_N": 0.00012136181703886002,
+    "dial_slope_mm_per_N": 0.1989782631387771
+  },
+  "fit_without_last_cycle": {
+    "E_MPa": 2689.77465789099,
+    "E_se_MPa": 4.984195241646955,
+    "c_rig_mm_per_N": 0.019910587041203298,
+    "c_rig_se_mm_per_N": 0.00047919785788568225,
+    "strain_slope_per_N": 0.00012153601049361044,
+    "dial_slope_mm_per_N": 0.1989836476187958
+  },
+  "held_out_cycle": 3,
+  "held_out": {
+    "prior_strain_microstrain": {
+      "rms_error": 168.95917795335558,
+      "error_at_top_load_percent": 17.5574420286305
+    },
+    "prior_deflection_mm": {
+      "rms_error": 0.08174299103907608,
+      "error_at_top_load_percent": 5.620356345764637
+    },
+    "calibrated_strain_microstrain": {
+      "rms_error": 6.206629157255304,
+      "error_at_top_load_percent": 0.5222187935447572
+    },
+    "calibrated_deflection_mm": {
+      "rms_error": 0.009615810062791661,
+      "error_at_top_load_percent": 0.35677539608234693
+    }
+  },
+  "hysteresis_per_cycle": {
+    "1": {
+      "deflection_mm": 0.020000000000000462,
+      "strain_microstrain": 15.61840764993227
+    },
+    "2": {
+      "deflection_mm": 0.020000000000000462,
+      "strain_microstrain": 14.418324860420014
+    },
+    "3": {
+      "deflection_mm": 0.019999999999999574,
+      "strain_microstrain": 14.80227809254526
+    }
+  },
+  "recovery": {
+    "E_true_MPa": 2700.0,
+    "E_error_in_standard_errors": -1.458247729912438,
+    "c_rig_true_mm_per_N": 0.02,
+    "c_rig_error_in_standard_errors": 0.3946034769601923
+  }
+}

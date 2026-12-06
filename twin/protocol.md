@@ -2,6 +2,7 @@
 # Bench test protocol for the digital twin (Phase 4)
 
 **Status: no test has been run.** Every measured field in this repository is empty or `PENDING`.
+The calibration code was exercised only on a SYNTHETIC session (`docs/twin.md`).
 
 Part under test: `best_bayes_opt` (`results/phase3/candidates/best_bayes_opt.step`, 31.9 g in the model).
 Goal: measure tip deflection and root strain against load, then fit the twin's modulus and the rig's
@@ -93,7 +94,8 @@ the shunt at the start of each session and stores the count change with the sess
 2. Shunt calibration, at zero load (the logger prompts).
 3. Drift record at zero load, one reading a minute for 10 minutes (`--drift-minutes 10`). The logger
    prints the span in microstrain, using the shunt calibration. If it exceeds 20 microstrain (a project
-   choice, not taken from a standard), find out why
+   choice, not taken from a standard; about 1 % of the 2090 microstrain the model
+   expects at the gauge at 1.5 kg, `results/phase4/model_response.json`), find out why
    (draught, sun, loose wire) before going on.
 4. Load steps: 0, 250, 500, 750, 1000, 1250, 1500 g up, then 1250 down to 0. That is one cycle;
    do three. At each step:
