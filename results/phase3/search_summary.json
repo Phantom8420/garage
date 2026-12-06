@@ -1,0 +1,462 @@
+{
+  "_header": "DRAFT - engineering analysis, not validated for safety-critical use.",
+  "verification_fingerprint": "2c44defcf08ef0bc31571a75e91fe83f7b8523bb5a19e0ceaddf75734e43344b",
+  "seeds": [
+    20261204,
+    20261205,
+    20261206,
+    20261207,
+    20261208,
+    20261209,
+    20261210,
+    20261211,
+    20261212,
+    20261213
+  ],
+  "budget": 100,
+  "workers": 4,
+  "threads_per_worker": "4",
+  "required_safety_factor": 3.3000000000000003,
+  "penalty_g": 100.0,
+  "invalid_score_g": 150.0,
+  "bootstrap": {
+    "seed": 20261205,
+    "resamples": 2000
+  },
+  "methods": {
+    "random": {
+      "final_best_score_g": {
+        "median": 41.992095806726184,
+        "ci95": [
+          39.98059334802282,
+          45.89090513897062
+        ],
+        "min": 35.95766697843998,
+        "max": 57.889366051988276
+      },
+      "seeds_that_found_a_feasible_design": 2,
+      "seeds_that_found_a_feasible_design_under_mass_target": 0,
+      "lightest_feasible_mass_g_per_seed": [
+        null,
+        null,
+        null,
+        null,
+        39.9810189921852,
+        null,
+        null,
+        null,
+        42.20332927160059,
+        null
+      ],
+      "best_scoring_design_is_feasible": 2,
+      "rejected_designs": 521,
+      "errors": [
+        "error_RuntimeError"
+      ],
+      "seconds_per_valid_evaluation": {
+        "median": 7.166,
+        "max": 30.393
+      },
+      "best_per_seed": [
+        {
+          "seed": 20261204,
+          "evaluation": 3,
+          "score": 39.946967459195115,
+          "status": "ok",
+          "mass_g": 37.05271376150338,
+          "max_von_mises_MPa": "15.91517087612156",
+          "safety_factor": 3.204489627976173,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.03037471759905378"
+        },
+        {
+          "seed": 20261205,
+          "evaluation": 85,
+          "score": 45.89090513897062,
+          "status": "ok",
+          "mass_g": 39.825665076242466,
+          "max_von_mises_MPa": "16.45242449639064",
+          "safety_factor": 3.099847077929971,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.02556137835463772"
+        },
+        {
+          "seed": 20261206,
+          "evaluation": 23,
+          "score": 57.889366051988276,
+          "status": "ok",
+          "mass_g": 31.042679236407952,
+          "max_von_mises_MPa": "21.126241289419806",
+          "safety_factor": 2.4140593350858497,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.04656826563019322"
+        },
+        {
+          "seed": 20261207,
+          "evaluation": 39,
+          "score": 41.030592907516024,
+          "status": "ok",
+          "mass_g": 34.30927430000666,
+          "max_von_mises_MPa": "16.56814314250117",
+          "safety_factor": 3.078196485952191,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.027448817500509773"
+        },
+        {
+          "seed": 20261208,
+          "evaluation": 92,
+          "score": 39.9810189921852,
+          "status": "ok",
+          "mass_g": 39.9810189921852,
+          "max_von_mises_MPa": "15.227147575618936",
+          "safety_factor": 3.349281258799845,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.02010082503030447"
+        },
+        {
+          "seed": 20261209,
+          "evaluation": 52,
+          "score": 46.377260403168094,
+          "status": "ok",
+          "mass_g": 36.14120445683609,
+          "max_von_mises_MPa": "17.21687434467619",
+          "safety_factor": 2.962210153771044,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.028895241018209186"
+        },
+        {
+          "seed": 20261210,
+          "evaluation": 22,
+          "score": 41.78086234185177,
+          "status": "ok",
+          "mass_g": 41.7313187419369,
+          "max_von_mises_MPa": "15.462205988018171",
+          "safety_factor": 3.2983650612028095,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.022169345551388244"
+        },
+        {
+          "seed": 20261211,
+          "evaluation": 90,
+          "score": 35.95766697843998,
+          "status": "ok",
+          "mass_g": 34.683183987361865,
+          "max_von_mises_MPa": "15.654053706448371",
+          "safety_factor": 3.2579420612944223,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.030741860703631618"
+        },
+        {
+          "seed": 20261212,
+          "evaluation": 91,
+          "score": 42.20332927160059,
+          "status": "ok",
+          "mass_g": 42.20332927160059,
+          "max_von_mises_MPa": "13.710537293573191",
+          "safety_factor": 3.7197666953508985,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.01708348047581137"
+        },
+        {
+          "seed": 20261213,
+          "evaluation": 59,
+          "score": 44.87460043258838,
+          "status": "ok",
+          "mass_g": 37.66254475847099,
+          "max_von_mises_MPa": "16.655768771282613",
+          "safety_factor": 3.0620021627541263,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.03851703426018003"
+        }
+      ]
+    },
+    "cma_es": {
+      "final_best_score_g": {
+        "median": 37.96033067083869,
+        "ci95": [
+          36.986840636314284,
+          40.826644533314564
+        ],
+        "min": 33.321725615774994,
+        "max": 46.49298056305052
+      },
+      "seeds_that_found_a_feasible_design": 6,
+      "seeds_that_found_a_feasible_design_under_mass_target": 0,
+      "lightest_feasible_mass_g_per_seed": [
+        38.47746662657939,
+        38.201860231173384,
+        36.986840636314284,
+        36.756426717998046,
+        null,
+        null,
+        38.06606095805284,
+        null,
+        33.321725615774994,
+        null
+      ],
+      "best_scoring_design_is_feasible": 5,
+      "rejected_designs": 421,
+      "errors": [],
+      "seconds_per_valid_evaluation": {
+        "median": 7.216,
+        "max": 14.503
+      },
+      "best_per_seed": [
+        {
+          "seed": 20261204,
+          "evaluation": 75,
+          "score": 38.47746662657939,
+          "status": "ok",
+          "mass_g": 38.47746662657939,
+          "max_von_mises_MPa": "15.451475649234654",
+          "safety_factor": 3.3006556239517577,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.018613299496881064"
+        },
+        {
+          "seed": 20261205,
+          "evaluation": 99,
+          "score": 38.13349047407787,
+          "status": "ok",
+          "mass_g": 34.49126781566118,
+          "max_von_mises_MPa": "16.038711021488066",
+          "safety_factor": 3.1798066522722497,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.035536604184083755"
+        },
+        {
+          "seed": 20261206,
+          "evaluation": 93,
+          "score": 36.986840636314284,
+          "status": "ok",
+          "mass_g": 36.986840636314284,
+          "max_von_mises_MPa": "14.641517805018772",
+          "safety_factor": 3.4832454311887244,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.024209800138072276"
+        },
+        {
+          "seed": 20261207,
+          "evaluation": 75,
+          "score": 36.756426717998046,
+          "status": "ok",
+          "mass_g": 36.756426717998046,
+          "max_von_mises_MPa": "13.443639678645797",
+          "safety_factor": 3.793615510315234,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.022111747090530588"
+        },
+        {
+          "seed": 20261208,
+          "evaluation": 36,
+          "score": 43.587228108576284,
+          "status": "ok",
+          "mass_g": 32.439543542230574,
+          "max_von_mises_MPa": "17.393520224113132",
+          "safety_factor": 2.932126409310592,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.03608459079639025"
+        },
+        {
+          "seed": 20261209,
+          "evaluation": 91,
+          "score": 37.854600383624536,
+          "status": "ok",
+          "mass_g": 36.180264780901695,
+          "max_von_mises_MPa": "15.717712714457308",
+          "safety_factor": 3.2447469251101464,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.031890190483148964"
+        },
+        {
+          "seed": 20261210,
+          "evaluation": 88,
+          "score": 38.06606095805284,
+          "status": "ok",
+          "mass_g": 38.06606095805284,
+          "max_von_mises_MPa": "14.964553791789049",
+          "safety_factor": 3.4080535049420155,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.024284370943201537"
+        },
+        {
+          "seed": 20261211,
+          "evaluation": 96,
+          "score": 46.49298056305052,
+          "status": "ok",
+          "mass_g": 34.713725618870804,
+          "max_von_mises_MPa": "17.518040053693532",
+          "safety_factor": 2.9112845868420694,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.029809542403975417"
+        },
+        {
+          "seed": 20261212,
+          "evaluation": 87,
+          "score": 33.321725615774994,
+          "status": "ok",
+          "mass_g": 33.321725615774994,
+          "max_von_mises_MPa": "14.139065860017821",
+          "safety_factor": 3.6070275437514456,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.03631961974327128"
+        },
+        {
+          "seed": 20261213,
+          "evaluation": 96,
+          "score": 37.02259680326477,
+          "status": "ok",
+          "mass_g": 34.53856089530629,
+          "max_von_mises_MPa": "15.84822095381071",
+          "safety_factor": 3.2180268150373705,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.028594813549635344"
+        }
+      ]
+    },
+    "bayes_opt": {
+      "final_best_score_g": {
+        "median": 33.21719538486495,
+        "ci95": [
+          32.477688948061214,
+          40.23580228616342
+        ],
+        "min": 31.898945510415338,
+        "max": 41.18135741260899
+      },
+      "seeds_that_found_a_feasible_design": 7,
+      "seeds_that_found_a_feasible_design_under_mass_target": 0,
+      "lightest_feasible_mass_g_per_seed": [
+        32.477688948061214,
+        31.898945510415338,
+        null,
+        33.309938877645024,
+        33.12445189208488,
+        32.711850068428326,
+        null,
+        38.73892105514221,
+        32.281158743398116,
+        null
+      ],
+      "best_scoring_design_is_feasible": 7,
+      "rejected_designs": 343,
+      "errors": [],
+      "seconds_per_valid_evaluation": {
+        "median": 7.476,
+        "max": 19.317
+      },
+      "best_per_seed": [
+        {
+          "seed": 20261204,
+          "evaluation": 98,
+          "score": 32.477688948061214,
+          "status": "ok",
+          "mass_g": 32.477688948061214,
+          "max_von_mises_MPa": "15.167320944590303",
+          "safety_factor": 3.362492307396585,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.04723438067438511"
+        },
+        {
+          "seed": 20261205,
+          "evaluation": 77,
+          "score": 31.898945510415338,
+          "status": "ok",
+          "mass_g": 31.898945510415338,
+          "max_von_mises_MPa": "14.541144743529719",
+          "safety_factor": 3.5072892058717144,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.0473153333183068"
+        },
+        {
+          "seed": 20261206,
+          "evaluation": 36,
+          "score": 40.23580228616342,
+          "status": "ok",
+          "mass_g": 32.71900022584446,
+          "max_von_mises_MPa": "16.710652095557016",
+          "safety_factor": 3.0519455320094746,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.031829640600311675"
+        },
+        {
+          "seed": 20261207,
+          "evaluation": 48,
+          "score": 33.309938877645024,
+          "status": "ok",
+          "mass_g": 33.309938877645024,
+          "max_von_mises_MPa": "15.343467692495308",
+          "safety_factor": 3.3238900763576913,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.03544628569455417"
+        },
+        {
+          "seed": 20261208,
+          "evaluation": 94,
+          "score": 33.12445189208488,
+          "status": "ok",
+          "mass_g": 33.12445189208488,
+          "max_von_mises_MPa": "15.126250841261006",
+          "safety_factor": 3.371621992469111,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.037966345852060955"
+        },
+        {
+          "seed": 20261209,
+          "evaluation": 68,
+          "score": 32.711850068428326,
+          "status": "ok",
+          "mass_g": 32.711850068428326,
+          "max_von_mises_MPa": "14.742946593852587",
+          "safety_factor": 3.4592813366946356,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.03423219507434995"
+        },
+        {
+          "seed": 20261210,
+          "evaluation": 78,
+          "score": 41.18135741260899,
+          "status": "ok",
+          "mass_g": 36.836273808384426,
+          "max_von_mises_MPa": "16.15656156198156",
+          "safety_factor": 3.1566122410605897,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.02989791832497707"
+        },
+        {
+          "seed": 20261211,
+          "evaluation": 62,
+          "score": 38.73892105514221,
+          "status": "ok",
+          "mass_g": 38.73892105514221,
+          "max_von_mises_MPa": "15.272560599818492",
+          "safety_factor": 3.339322156666127,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.021921118566170014"
+        },
+        {
+          "seed": 20261212,
+          "evaluation": 86,
+          "score": 32.281158743398116,
+          "status": "ok",
+          "mass_g": 32.281158743398116,
+          "max_von_mises_MPa": "15.01275073296593",
+          "safety_factor": 3.3971122885568885,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.04448047575411483"
+        },
+        {
+          "seed": 20261213,
+          "evaluation": 81,
+          "score": 40.66652562944333,
+          "status": "ok",
+          "mass_g": 35.18474140952824,
+          "max_von_mises_MPa": "16.35086456826848",
+          "safety_factor": 3.1191011207428025,
+          "governed_by": "regular",
+          "displacement_over_arm_length": "0.03717110521442439"
+        }
+      ]
+    }
+  }
+}
