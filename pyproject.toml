@@ -23,6 +23,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest==9.2.0", "hypothesis==6.170.24"]
+rig = ["pyserial==3.5"]
 
 [build-system]
 requires = ["setuptools"]
