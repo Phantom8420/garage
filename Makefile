@@ -23,3 +23,4 @@ phase2:
 
 phase3:
 	$(PY) experiments/phase3_search.py
+	$(PY) experiments/phase3_sensitivity.py

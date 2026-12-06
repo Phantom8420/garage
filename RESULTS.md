@@ -27,5 +27,7 @@ a simulation that has not been compared with a printed part.
 | Lightest feasible searched design, production mesh | 31.9 g | same | same |
 | Search convergence figure | `search_convergence.png` | same | `results/phase3/` |
 | Time per valid evaluation, 4 parallel processes | median 7.2 s, maximum 30 s | same | `results/phase3/search_summary.json` |
+| Sobol total-order indices of safety factor, +/- 10 % box around the best design | rib height 0.53 (0.32 to 0.78), rib thickness 0.15 (0.09 to 0.21), others 0.06 or less | `experiments/phase3_sensitivity.py` | `results/phase3/sensitivity.json`, `sobol.png`, every design in `sobol.csv` |
+| One-at-a-time sweeps around the best design | 17 of 65 rejected; centre is bounded by geometry rules | same | `results/phase3/oat.csv`, `oat.png` |
 
 CSV files start with `#` lines; read them with `comment="#"`.
