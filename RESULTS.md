@@ -29,5 +29,6 @@ a simulation that has not been compared with a printed part.
 | Time per valid evaluation, 4 parallel processes | median 7.2 s, maximum 30 s | same | `results/phase3/search_summary.json` |
 | Sobol total-order indices of safety factor, +/- 10 % box around the best design | rib height 0.53 (0.32 to 0.78), rib thickness 0.15 (0.09 to 0.21), others 0.06 or less | `experiments/phase3_sensitivity.py` | `results/phase3/sensitivity.json`, `sobol.png`, every design in `sobol.csv` |
 | One-at-a-time sweeps around the best design | 17 of 65 rejected; centre is bounded by geometry rules | same | `results/phase3/oat.csv`, `oat.png` |
+| Best design per method re-run on the finer mesh | 31.9 g SF 3.43 (Bayesian optimisation), 33.3 g SF 3.46 (CMA-ES), 40.0 g SF 3.33 (random) | `experiments/phase3_candidates.py` | `results/phase3/candidates.json`; STEP, STL, render and one-page summary each in `results/phase3/candidates/` |
 
 CSV files start with `#` lines; read them with `comment="#"`.
