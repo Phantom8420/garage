@@ -1,0 +1,53 @@
+{
+  "_header": "DRAFT - engineering analysis, not validated for safety-critical use.",
+  "verification_fingerprint": "2c44defcf08ef0bc31571a75e91fe83f7b8523bb5a19e0ceaddf75734e43344b",
+  "candidate": "best_bayes_opt",
+  "params": {
+    "plate_thickness": 2.0438450613375845,
+    "root_width": 28.24199230533753,
+    "tip_width_ratio": 0.7873035854452332,
+    "rib_count": 3,
+    "rib_height": 7.675250885975454,
+    "rib_tip_ratio": 0.27943504551333764,
+    "rib_thickness": 3.6079800988246506,
+    "fillet_radius": 1.6266111912011816,
+    "hole_diameter": 6.6958941148859905,
+    "hole_count": 0
+  },
+  "E0_MPa": 2300.0,
+  "nu": 0.35,
+  "gauge": {
+    "x": 15.0,
+    "length": 5.0,
+    "width": 3.0
+  },
+  "dial": {
+    "x": 90.0,
+    "radius": 1.5
+  },
+  "production": {
+    "mesh_h_mm": 4.0,
+    "mesh_scale": 1.0,
+    "dofs": 64581,
+    "gauge_fit_nodes": 23,
+    "dial_nodes": 5,
+    "strain_per_N": 0.0001420941945340401,
+    "strain_fit_rms_residual_per_N": 1.6303812103659013e-07,
+    "dial_mm_per_N": 0.21006468720530075,
+    "load_point_displacement_mm_per_N": 0.2789276523911426,
+    "seconds": 19.56987300000037
+  },
+  "fine": {
+    "mesh_h_mm": 2.5,
+    "mesh_scale": 0.5,
+    "dofs": 197025,
+    "gauge_fit_nodes": 59,
+    "dial_nodes": 12,
+    "strain_per_N": 0.00014213238306386383,
+    "strain_fit_rms_residual_per_N": 2.0905552539929172e-07,
+    "dial_mm_per_N": 0.20942007837068974,
+    "load_point_displacement_mm_per_N": 0.2793361824863007,
+    "seconds": 52.41104230000019
+  },
+  "used": "fine"
+}
