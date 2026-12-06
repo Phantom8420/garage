@@ -1,7 +1,7 @@
 <!-- DRAFT - engineering analysis, not validated for safety-critical use. -->
 # Garage: a verified generate-simulate-score loop for parametric parts
 
-**Status: Phase 2 of 5 (geometry and verified FEA). Nothing has been optimised or measured yet.**
+**Status: Phase 4 of 5. Geometry, verified FEA, design search and a twin calibrated on SYNTHETIC data only. No part has been printed or measured.**
 
 Safety: parts from this repository are for low-load bench tests only (1.5 kg hanging mass at most,
 eye protection on). Never use one in a human-carrying, flight-critical, load-critical or
@@ -37,7 +37,7 @@ See `RESULTS.md`.
 ## Layout
 
 `garage/` code, `spec/` part specification, `tests/`, `experiments/` scripts that write `results/`,
-`docs/` notes. `twin/` (physical protocol) is filled in Phase 4.
+`docs/` notes. `twin/` bench protocol and logger firmware.
 
 ## Modelling simplifications so far
 
